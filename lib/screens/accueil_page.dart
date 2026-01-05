@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:test_env/screens/CreerEventPage.dart';
 // Imports des constantes pour le style
 import '../constants/app_sizes.dart';
 import '../constants/app_colors.dart';
@@ -122,7 +123,7 @@ class _AccueilPageState extends State<AccueilPage> {
                                           icon: const Icon(Icons.edit, color: Colors.orange),
                                           onPressed: () {
                                             // Appel de la fonction du fichier modifier_db.dart
-                                            ModifierDB.modiferEvent(event.id, "Modification en cours...");
+                                            //ModifierDB.modiferEvent(event.id, "Modification en cours...");
                                             ScaffoldMessenger.of(context).showSnackBar(
                                               const SnackBar(content: Text("Événement prêt à être modifié")),
                                             );
@@ -132,7 +133,7 @@ class _AccueilPageState extends State<AccueilPage> {
                                           icon: const Icon(Icons.delete, color: Colors.redAccent),
                                           onPressed: () {
                                             // Action de suppression
-                                            ModifierDB.deleteEvent(event.id);
+                                            //ModifierDB.deleteEvent(event.id);
 
                                             // On recharge la page en remettant l'index à null pour "fermer" l'item supprimé
                                             setState(() {
@@ -153,8 +154,7 @@ class _AccueilPageState extends State<AccueilPage> {
                                         Navigator.push(
                                           context,
                                           MaterialPageRoute(
-                                            builder: (context) => DetailsEventPage(event: event),
-                                          ),
+                                            builder: (context) => CreerEventPage()                                          ),
                                         );
                                       },
                                       icon: const Icon(Icons.info_outline, size: 18),

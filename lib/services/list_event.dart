@@ -1,0 +1,1 @@
+// On récupérer tout les info d'une liste et on créer tout les objet assosier ce qui donne une liste d'objet et la renvoie ( la fonction doit donc etre Templates)

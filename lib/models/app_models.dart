@@ -25,8 +25,8 @@ class Event {
   final List<Employer> employes;
   final List<Materielle> materiels;
 
-  Event({
-    required this.id,
+
+  Event({ required this.id,
     required this.nom,
     required this.dateDeb,
     required this.dateFin,
@@ -34,4 +34,16 @@ class Event {
     required this.employes,
     required this.materiels,
   });
+
+  factory Event.empty() {
+    return Event(
+      id: '',
+      nom: '',
+      dateDeb: '',
+      dateFin: '',
+      coutTotal: 0.0,
+      employes: [],
+      materiels: [],
+    );
+  }
 }
